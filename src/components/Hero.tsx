@@ -16,7 +16,7 @@ const Hero = () => {
             style={{ animationDelay: "0.2s" }}
           >
             <p className="text-lg md:text-xl text-gigfig-dark-text/90">
-              Skip the Hiring. Your AI Assistant Is Ready Now.
+              Turn Business Operation Problems into Automated solutions
             </p>
           </div>
           <div 

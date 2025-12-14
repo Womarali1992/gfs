@@ -31,7 +31,7 @@ const Services = () => {
             </div>
             <div className="w-full h-1 bg-gradient-to-r from-gigfig-purple/50 to-emerald-500/50 mb-4"></div>
             <p className="text-lg text-gray-600 leading-relaxed">
-              We handle the full setup—analyzing your systems and embedding the AI assistant directly into your existing workflow. No disruption, no confusion—just a frictionless addition that works from day one.
+              We do the full implementation end-to-end: embedding your automation directly into how your team already works
             </p>
           </div>
           
@@ -53,7 +53,7 @@ const Services = () => {
             </div>
             <div className="w-full h-1 bg-gradient-to-r from-gigfig-purple/50 to-emerald-500/50 mb-4"></div>
             <p className="text-lg text-gray-600 leading-relaxed">
-              Our AI assistant keeps solving your recurring tasks without requiring constant input, maintenance, or rising costs. One solution, always running—so you stay focused on growth, not management.
+              Your automation runs in the background across your workflows, so you stay focused on customers and growth, not operations.
             </p>
           </div>
           
@@ -75,7 +75,7 @@ const Services = () => {
             </div>
             <div className="w-full h-1 bg-gradient-to-r from-gigfig-purple/50 to-emerald-500/50 mb-4"></div>
             <p className="text-lg text-gray-600 leading-relaxed">
-              We go beyond plug-and-play. Need something tailored? We design purpose-built automations and custom workflows to match exactly how your business operates—no compromises.
+              We design automations, integrations, and workflows that match your processes exactly—so the system fits your business
             </p>
           </div>
         </div>
